@@ -1,0 +1,135 @@
+/* =========================================================================
+   INFODD — Estilos
+   Colores tomados de la identidad ORAP (turquesa, verde y gris).
+   ========================================================================= */
+:root {
+  --turquesa: #1f8a99;
+  --turquesa-claro: #5bc4d1;
+  --verde: #6fa52b;
+  --verde-claro: #eaf4dc;
+  --gris: #4a4f55;
+  --gris-claro: #f3f5f6;
+  --borde: #dde3e6;
+  --texto: #1d2327;
+  --radio: 14px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--texto);
+  background: var(--gris-claro);
+  /* deja espacio para la "muesca" de algunos celulares */
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* ---------- Encabezado ---------- */
+.barra {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; align-items: center; gap: 10px;
+  padding: calc(10px + env(safe-area-inset-top)) 14px 10px;
+  background: #fff;
+  border-bottom: 3px solid var(--turquesa-claro);
+}
+.logo { width: 48px; height: 48px; }
+.titulo { display: flex; flex-direction: column; line-height: 1.1; }
+.titulo strong { font-size: 1.25rem; color: var(--turquesa); }
+.titulo small { font-size: .75rem; color: var(--gris); }
+.btn-atras {
+  border: 0; background: var(--gris-claro); color: var(--turquesa);
+  font-size: 1.8rem; line-height: 1; width: 40px; height: 40px;
+  border-radius: 50%; cursor: pointer;
+}
+
+main { max-width: 640px; margin: 0 auto; padding: 14px; }
+.cargando { text-align: center; color: var(--gris); padding: 40px 0; }
+
+/* ---------- Botón grande de ubicación ---------- */
+.btn-ubicacion {
+  width: 100%; border: 0; border-radius: var(--radio);
+  padding: 16px; font-size: 1.05rem; font-weight: 600;
+  background: var(--turquesa); color: #fff; cursor: pointer;
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  box-shadow: 0 3px 10px rgba(31,138,153,.3);
+}
+.btn-ubicacion:active { transform: scale(.98); }
+
+/* ---------- Buscador ---------- */
+.buscador {
+  width: 100%; margin: 14px 0 4px; padding: 12px 14px;
+  font-size: 1rem; border: 1px solid var(--borde); border-radius: var(--radio);
+  background: #fff;
+}
+
+h2 { font-size: 1rem; color: var(--gris); margin: 18px 4px 8px;
+     text-transform: uppercase; letter-spacing: .04em; }
+
+/* ---------- Listas de decanatos y parroquias ---------- */
+.lista { list-style: none; margin: 0; padding: 0; }
+.lista li a {
+  display: flex; align-items: center; gap: 12px;
+  background: #fff; margin-bottom: 8px; padding: 12px 14px;
+  border-radius: var(--radio); text-decoration: none; color: inherit;
+  border: 1px solid var(--borde);
+}
+.lista li a:active { background: var(--verde-claro); }
+.num {
+  flex: 0 0 auto; min-width: 36px; height: 36px; padding: 0 6px;
+  border-radius: 18px; background: var(--turquesa-claro); color: #fff;
+  font-weight: 700; display: flex; align-items: center; justify-content: center;
+  font-size: .85rem;
+}
+.lista .info { flex: 1; min-width: 0; }
+.lista .nombre { font-weight: 600; }
+.lista .detalle { font-size: .82rem; color: var(--gris); margin-top: 2px; }
+.flecha { color: var(--turquesa); font-size: 1.4rem; }
+
+/* ---------- Tarjeta de ficha (decanato o parroquia) ---------- */
+.ficha {
+  background: #fff; border-radius: var(--radio); padding: 16px;
+  border: 1px solid var(--borde); margin-bottom: 12px;
+}
+.ficha h1 { font-size: 1.25rem; margin: 0 0 4px; color: var(--turquesa); }
+.ficha .sub { color: var(--gris); font-size: .9rem; margin: 0; }
+.ficha .sub a { color: var(--verde); font-weight: 600; text-decoration: none; }
+
+.dato { padding: 10px 0; border-top: 1px solid var(--gris-claro); }
+.dato:first-of-type { border-top: 0; }
+.dato .etq { font-size: .78rem; color: var(--gris); text-transform: uppercase;
+             letter-spacing: .03em; }
+.dato .val { font-size: 1.02rem; margin-top: 2px; }
+.vacio { color: #9aa3a8; font-style: italic; }
+
+/* Cifras de habitantes en dos columnas */
+.cifras { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.cifra { background: var(--gris-claro); border-radius: 10px; padding: 10px; text-align: center; }
+.cifra b { display: block; font-size: 1.15rem; color: var(--turquesa); }
+.cifra span { font-size: .75rem; color: var(--gris); }
+.cifra.verde b { color: var(--verde); }
+
+/* Botones de acción (llamar, Maps) */
+.acciones { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 4px; }
+.btn {
+  flex: 1; min-width: 140px; text-align: center; text-decoration: none;
+  padding: 12px; border-radius: 10px; font-weight: 600; font-size: .95rem;
+  border: 2px solid var(--turquesa); color: var(--turquesa); background: #fff;
+}
+.btn.lleno { background: var(--turquesa); color: #fff; }
+.tel { color: var(--turquesa); font-weight: 600; text-decoration: none; }
+
+/* Horarios de misa */
+.misas { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.misas td { padding: 6px 0; vertical-align: top; border-top: 1px solid var(--gris-claro); }
+.misas td:first-child { font-weight: 600; width: 34%; }
+.misas .lugar { color: var(--gris); font-size: .85rem; }
+
+/* Avisos (ubicación, errores) */
+.aviso { border-radius: var(--radio); padding: 12px 14px; margin-bottom: 12px; font-size: .92rem; }
+.aviso.info { background: #e6f5f7; color: #145e68; }
+.aviso.alerta { background: #fff4df; color: #7a5200; }
+.aviso.error { background: #fde8e8; color: #8a1f1f; }
+
+.pie { text-align: center; font-size: .72rem; color: var(--gris); padding: 16px 14px 24px; }
+#estadoRed { display: block; margin-top: 4px; }

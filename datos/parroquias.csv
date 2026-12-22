@@ -1,0 +1,136 @@
+IdP,IdD,Parroquia,NombreCorto,Parroco,ModeradorCPP,TelOficina,Hab2020,Hab2026,Latitud,Longitud
+1_1,1,"Parroquia de Santiago Querétaro, Qro., A.R.",Santiago,,,,6492,6653,20.594829,-100.389393
+1_2,1,"Parroquia del Sagrado Corazón de Jesús, Querétaro",Sagrado Corazón de Jesús,,,,3881,3147,20.591914,-100.393924
+1_3,1,"Parroquia de la Divina Pastora San Francisquito, Querétaro, Qro.",Divina Pastora,,,,6897,7200,20.589331,-100.381372
+1_4,1,"Parroquia de Santa Ana, Querétaro, Qro., A.R.",Santa Ana,,,,6823,7038,20.594312,-100.401537
+1_5,1,"Parroquia de Cristo Rey, Querétaro, Qro., A.R.",Cristo Rey,,,,3637,3039,20.587383,-100.406327
+1_6,1,"Parroquia de N. Sra. del Rosario del Rayo, Querétaro, Qro., A.R.",Nuestra Señora del Rosario del Rayo,,,,8113,7420,20.581977,-100.390362
+2_1,2,"Parroquia de Pentecostés, Querétaro, Qro., A.R.",Pentecostés,,,,15750,15393,20.583172,-100.374303
+2_2,2,"Parroquia de Nuestra Señora del Perpetuo Socorro de la Ciudad de Querétaro, Qro., A.R.",Nuestra Señora del Perpetuo Socorro,,,,4878,3993,20.593111,-100.37055
+2_3,2,"Parroquia de San Isidro, Querétaro, Qro., A.R.",San Isidro,,,,2476,2218,20.598843,-100.376539
+2_4,2,"Parroquia de María Puerta del Cielo, Querétaro, Qro., A.R.",María Puerta del Cielo,,,,10818,10599,20.617466,-100.374091
+2_5,2,"Parroquia de Jesús de Nazareth, Querétaro, A.R.",Jesús de Nazareth,,,,11869,14882,20.564413,-100.370522
+2_6,2,"Parroquia Santa Teresa del Niño Jesús, Querétaro, Qro., A.R.",Santa Teresa del Niño Jesús,,,,13747,15885,20.615254,-100.363346
+2_7,2,"Parroquia la Inmaculada Concepción de María, Querétaro, Qro., A.R.",Inmaculada Concepción de María,,,,6599,6019,20.606125,-100.38264
+3_1,3,"Parroquia de Ntra. Sra. de San Juan de los Lagos, Querétaro, Qro., A.R.",Nuestra Señora de San Juan de los Lagos,,,,18839,17475,20.571488,-100.392877
+3_2,3,"Parroquia del Divino Redentor, Querétaro, Qro., A.R.",Divino Redentor,,,,16910,16104,20.565733,-100.392339
+3_3,3,"Parroquia de Nuestra Señora de Guadalupe de la Colonia Agraria de Querétaro, Querétaro, A.R.",Nuestra Señora de Guadalupe,,,,29560,30313,20.559041,-100.39702
+3_4,3,"Parroquia Nuestra Señora de Lourdes, Querétaro, Qro., A.R.",Nuestra Señora de Guadalupe,,,,28482,29271,20.558753,-100.378648
+3_5,3,"Parroquia de Nuestra Señora del Rosario y San Martín Caballero, Qro., A.R.",Nuestra Señora del Rosario y San Martín Caballero,,,,7785,7470,20.56965,-100.378817
+3_6,3,"Parroquia de la Santísima Trinidad, Venceremos, Corregidora, Qro., A.R.",La Santísima Trinidad,,,,16032,16888,20.55136,-100.391087
+4_1,4,"Parroquia de San Sebastián, Querétaro, Qro., A.R.",San Sebastián,,,,7216,7526,20.600376,-100.392706
+4_2,4,"Parroquia del Santo Niño, Querétaro, Qro., A.R.",Santo Niño,,,,6210,5590,20.604664,-100.391567
+4_3,4,"Parroquia de la Resurrección, Querétaro, Qro., A. R",La Resurrección,,,,16896,17181,20.603799,-100.396563
+4_4,4,"Parroquia de San Agustín del Retablo, Querétaro, Qro., A.R.",San Agustín del Retablo,,,,6417,6663,20.597584,-100.409318
+4_5,4,"Parroquia de María Madre de la Iglesia, Querétaro, Qro., A.R.",María Madre de la Iglesia,,,,8308,7638,20.61581,-100.418125
+5_1,5,"Parroquia de las Bienaventuranzas, Querétaro, Qro., A.R.",Las Bienaventuranzas,,,,21697,22402,20.631176,-100.39167
+5_2,5,"Parroquia de Jesucristo Sumo y Eterno Sacerdote, Querétaro, Qro., A.R.",Jesucristo Sumo y Eterno Sacerdote,,,,31438,32060,20.622495,-100.406057
+5_3,5,"Parroquia de San Pedro Apóstol, San Pedrito Peñuelas, Qro., A.R.",San Pedro Apóstol,,,,18876,19175,20.637974,-100.397578
+5_4,5,"Parroquia Cristo Profeta, Querétaro, Qro., A.R.",Cristo Profeta,,,,39185,40925,20.648571,-100.402629
+5_5,5,"Parroquia San José el Alto, Querétaro, Qro., A.R.",San José el Alto,,,,31461,34194,20.655021,-100.38186
+5_6,5,"Parroquia de San Junípero Serra, El Marqués, Qro., A.R.",San Junípero Serra,,,,54925,94556,20.65901,-100.342788
+5_7,5,"Parroquia de San Juan Pablo II, Querétaro, Qro., A.R.",San Juan Pablo II,,,,29473,31316,20.647256,-100.410273
+5_8,5,"Parroquia de la Ascensión del Señor, Querétaro, Qro., A.R.",La Ascensión del Señor,,,,11293,12159,20.635243,-100.409308
+6_1,6,"Parroquia de San Francisco Galileo, Villa Corregidora, Qro., A.R.",San Francisco Galileo,,,,21284,23393,20.539368,-100.441709
+6_2,6,"Parroquia Nuestra Señora de los Ángeles, Corregidora, Qro., A.R",Nuestra Señora de los Ángeles,,,,14167,17999,20.535161,-100.488675
+6_3,6,"Parroquia Nuestra Señora del Rosario, Bravo, Corregidora, Qro., A.R.",Nuestra Señora del Rosario,,,,11252,12781,20.40292,-100.42164
+6_4,6,"Parroquia Santa Bárbara, Corregidora, Qro., A.R.",Santa Bárbara,,,,14791,16008,20.52504,-100.442257
+6_5,6,"Parroquia de Nuestra Señora de San Juan de los Lagos, La Negreta, Corregidora, Qro., A.R.",Nuestra Señora de Sam Juan de los Lagos,,,,25153,28838,20.527715,-100.450513
+6_6,6,"Parroquia del Espíritu Santo, Emiliano Zapata, Qro., A.R.",Espíritu Santo,,,,28747,36969,20.554037,-100.43771
+7_1,7,"Parroquia de la Sagrada Familia, Querétaro, Qro., A.R.",La Sagrada Familia,,,,19360,20318,20.571532,-100.412519
+7_2,7,"Parroquia de los Beatos Mártires Mexicanos de Cristo Rey, Querétaro, Qro.",Los Beatos Mártires Mexicanos de Cristo Rey,,,,20888,23575,20.581412,-100.421682
+7_3,7,"Parroquia de la Virgen de la Anunciación, A.R.",La Virgen de la Anunciación,,,,18165,20200,20.54281,-100.414703
+7_4,7,"Parroquia de Nuestra Señora de la Esperanza, Querétaro, A. R",Nuestra Señora de la Esperanza,,,,25098,27068,20.546348,-100.407278
+7_5,7,"Parroquia de Nuestra Señora de Fátima, San José de los Olvera, Corregidora, Qro.",Nuestra Señora de Fátima,,,,12971,13556,20.556488,-100.414214
+7_6,7,"Parroquia de San Juan Pablo II, Corregidora, Qro., A.R.",San Juan Pablo II,,,,14782,20336,20.51948,-100.4128
+8_1,8,"Parroquia de Santa Rosa de Lima, Sta. Rosa Jáuregui, Qro., A.R.",Santa Rosa de Lima,,,,32161,34587,20.741864,-100.44857
+8_2,8,"Parroquia de San José, Buenavista, Qro., A.R.",San José,,,,19305,20229,20.819885,-100.467509
+8_3,8,"Parroquia de El Señor de la Piedad, Querétaro, Qro., A.R.",El Señor de la Piedad,,,,23748,26638,20.6773,-100.458581
+8_4,8,"Parroquia de San Juan Diego, Querétaro, Qro., A.R.",San Juan Diego,,,,16404,17435,20.86139,-100.4192
+8_5,8,"Parroquia de San Judas Tadeo y de la Santa Cruz, Querétaro, Qro., A.R.",San Judas Tadeo y de la Santa Cruz,,,,34964,39142,20.716729,-100.445935
+8_6,8,"Parroquia el Sagrado Corazón de Jesús, Puerto de Aguirre, Querétaro, Qro., A.R.",El Sagrado Corazón de Jesús,,,,10315,10792,20.808216,-100.429566
+8_7,8,"Parroquia Santa Ana, El Salitre Querétaro, Qro., A.R.",Santa Ana,,,,11084,12653,20.665626,-100.422978
+8_8,8,"Parroquia de San Pablo Apóstol, Montenegro, Qro., A.R.",San Pablo Apóstol,,,,20136,22493,20.763485,-100.427984
+9_1,9,"Parroquia de San Miguel Carrillo, Carrillo, Qro., A.R.",San Miguel Arcángel,,,,47725,48466,20.606187,-100.429021
+9_2,9,"Parroquia de Corpus Christi, Querétaro, Qro., A.R",Corpus Christi,,,,4087,4073,20.620672,-100.424954
+9_3,9,"Parroquia de Santa María Magdalena, Querétaro, Qro., A.R.",Santa María Magdalena,,,,24869,25523,20.597926,-100.447654
+9_4,9,"Parroquia de San Pedro Mártir, Querétaro, Qro., A.R.",San Pedro Mártir,,,,49981,54850,20.617256,-100.470184
+9_5,9,"Parroquia la Divina Providencia, Querétaro, Qro., A.R.",La Divina Providencia,,,,35661,36242,20.625929,-100.44502
+9_6,9,"Parroquia de San Judas Tadeo, Carrillo, Qro., A.R.",San Judas Tadeo,,,,12403,13182,20.615609,-100.447295
+10_1,10,"Parroquia de N. Sra. de la Paz, Querétaro, Qro., A.R.",Nuestra Señora de la Paz,,,,28678,28197,20.635174,-100.448055
+10_2,10,"Parroquia del Beato Rafael Guízar Valencia de Tlacote el Bajo, Qro.",Beato Rafael Guizar Valencia,,,,13386,13822,20.662198,-100.504913
+10_3,10,"Parroquia Misterio de la Encarnación del Hijo de Dios, Querétaro, Qro.",Misterio de la Encarnación del Hijo de Dios,,,,31436,33123,20.649323,-100.449039
+10_4,10,"Parroquia Nuestra Señora de la Luz, Querétaro, Qro., A.R.",Nuestra Señora de la Luz,,,,36593,37387,20.635633,-100.457389
+10_5,10,"Parroquia La Candelaria, Puertas de San Miguel. Qro., A.R.",La Candelaria,,,,38827,43164,20.65753,-100.46851
+10_6,10,"Parroquia Señor de la Amistad, Tenochtitlán, Qro. A.R.",Señor de la Amistad,,,,44505,50841,20.63617,-100.480714
+10_7,10,"Parroquia Peregrino de Emaús, La Peña, Qro. A.R.",Peregrino de Emaús,,,,18433,21326,20.644687,-100.461018
+11_1,11,"Parroquia de San Pedro, La Cañada, Qro., A.R.",San Pedro,,,,11342,12465,20.606762,-100.331251
+11_2,11,"Parroquia de la Purísima Concepción, Hércules, Qro., A.R.",La Purísima Concepción,,,,11663,11893,20.600008,-100.357154
+11_3,11,"Parroquia de San Felipe de Jesús, Chichimequillas, Qro., A.R.",San Felipe de Jesús,,,,26127,29086,20.766313,-100.335105
+11_4,11,"Parroquia de San Alfonso Ma. de Ligorio, Amazcala, Qro., A. R",San Alfonso Ma de Ligorio,,,,23990,28127,20.69911,-100.26283
+11_5,11,"Parroquia de Jesús, María y José, El Marqués, Qro., A.R.",Jesús María y José,,,,23905,34848,20.622905,-100.258414
+11_6,11,"Parroquia el Señor de la Transfiguración, Milenio III, Qro., A.R.",El Señor de la Transfiguración,,,,28052,38427,20.59693,-100.35207
+11_7,11,"Parroquia El Señor de la Misericordia, Ciudad Maderas, Qro., A.R.",El Señor de la Misericordia,,,,29935,49468,20.61118,-100.27306
+11_8,11,"Santa María del Camino, Saldarriaga.",Santa María del Camino,,,,6552,8031,20.629015,-100.290203
+12_1,12,"Parroquia de San Pedro y San Pablo, Cadereyta, Qro., A.R.",San Pedro y San Pablo,,,,33530,34072,20.69453,-99.81453
+12_2,12,"Parroquia de San Antonio, El Doctor, Qro., A.R.",San Antonio,,,,2841,2726,20.85109,-99.58742
+12_3,12,"Parroquia de San José, Vizarrón, Qro., A.R.",San José,,,,12519,13495,20.831841,-99.719825
+12_4,12,"Parroquia de Ntra. Sra. de los Dolores, Maconí, Qro., A.R.",Nuestra Señora de los Dolores,,,,6621,6337,20.83491,-99.53333
+12_5,12,"Parroquia de Santa María de Guadalupe del Palmar, Cadereyta de Montes, Qro., A.R.",Santa María de Guadalupe,,,,13632,13785,20.693178,-99.709373
+12_6,12,"Parroquia de San Pedro, Tolimán, Qro., A.R.",San Pedro,,,,24664,25701,20.908882,-99.930646
+12_7,12,"Parroquia de Santa María de la Asunción, Peñamiller, Qro., A.R.",Santa María de la Asunción,,,,14579,15722,21.05327,-99.814062
+12_8,12,"Parroquia de San Joaquín, San Joaquín, Qro., A.R.",San Joaquín,,,,8291,8033,20.916049,-99.566082
+13_1,13,"Parroquia de Santa María, Amealco, Qro., A.R.",Santa María,,,,30825,35162,20.186923,-100.144744
+13_2,13,"Parroquia de la Inmaculada Concepción, la Torre, Qro., A.R.",La Inmaculada Concepción,,,,21095,22084,20.07749,-100.10131
+13_3,13,"Parroquia de San Miguel Arcángel de Huimilpan, Qro., A.R.",San Miguel Arcángel,,,,17991,17846,20.375287,-100.274588
+13_4,13,"Parroquia del Sagrado Corazón, Lagunillas, Qro., A.R.",Sagrado Corazón,,,,17767,17793,20.458724,-100.292466
+13_5,13,"Parroquia de Santa Lucía, Santa Lucía, Qro., A.R.",Santa Lucía,,,,8767,9428,20.31374,-100.05717
+13_6,13,"Parroquia San Ildefonso, Amealco",San Ildefonso,,,,15316,17145,20.14457,-99.95588
+14_1,14,"Parroquia de San Juan Bautista, San Juan del Río, Qro., A.R.",San Juan Bautista,,,,27087,28790,20.389372,-99.996544
+14_2,14,"Parroquia La Natividad del Señor, San Juan del Río, Qro.",La Natividad del Señor,,,,28336,27894,20.380041,-99.988176
+14_3,14,"Parroquia de Santo Domingo, San Juan del Río, Qro., A.R.",Santo Domingo,,,,18478,20103,20.386275,-99.999739
+14_4,14,"Parroquia de Cristo Rey, San Juan del Río, Qro., A.R.",Cristo Rey,,,,17324,22827,20.406543,-100.016308
+15_1,15,"Parroquia de Santa María de Guadalupe, Pedro Escobedo, Qro., A.R.",Santa María de Guadalupe,,,,42675,45360,20.501681,-100.144416
+15_2,15,"Parroquia del Santo Niño de Praga, La Venta, Pedro Escobedo, Qro., A.R.",Santo Niño de Praga,,,,30910,31947,20.488555,-100.186562
+15_3,15,"Parroquia de San José, Galindo, Qro., A.R.",San José,,,,26368,28012,20.397081,-100.09868
+15_4,15,"Parroquia Nuestra Señora de Guadalupe, La Estancia, San Juan del Río, Qro., A.R.",Nuestra Señora de Guadalupe,,,,10149,11168,20.421578,-100.068678
+15_5,15,"Parroquia de Nuestra Señora de Guadalupe, El Colorado, Qro., A.R.",De Nuestra Señora de Guadalupe,,,,44746,66008,20.563153,-100.244325
+15_6,15,"Parroquia San Juan María Vianney, Miranda El Marqués, Qro., A.R.",San Juan María Vianney,,,,8110,10935,20.569048,-100.322049
+16_1,16,"Parroquia de San José Obrero, San Juan del Río, Qro., A.R.",San José Obrero,,,,48122,50884,20.381051,-99.96035
+16_2,16,"Parroquia de San Pedro, San Pedro Ahuacatlán, Qro., A.R.",San Pedro,,,,37200,40787,20.443697,-99.988858
+16_3,16,"Parroquia de Jesús el Buen Pastor, Paso de Mata, Qro., A.R.",Jesús El Buen Pastor,,,,22154,23550,20.339747,-99.926927
+16_4,16,"Parroquia Santa María de Guadalupe, Banthí San Juan del Río, Qro.",Santa María de Guadalupe,,,,34439,39829,20.396058,-99.95517
+16_5,16,"Parroquia San Juan Pablo II, Cerro Gordo, Qro., A.R.",San Juan Pablo II,,,,19102,24531,20.37284,-99.91351
+17_1,17,"Parroquia de San Francisco de Asís, Colón, Qro., A.R.",San Francisco de Asís,,,,20001,22530,20.787222,-100.045994
+17_2,17,"Parroquia de Ntra. Sra. de la Esperanza, Esperanza, Qro., A.R.",Nuestra Señora de la Esperanza,,,,17542,19495,20.646834,-100.113176
+17_3,17,"Parroquia del Sagrado Corazón de Jesús, El Zamorano, Qro., A.R.",Sagrado Corazón de Jesés,,,,10223,11096,20.80773,-100.1171
+17_4,17,"Parroquia de Santa María de la Asunción, Tequisquiapan, Qro., A.R.",Santa María de la Asunción,,,,47628,57603,20.522901,-99.891427
+17_5,17,"Parroquia San José Fuentezuelas, Tequisquiapan, Qro., A.R.",San José,,,,17685,20410,20.554295,-99.980423
+17_6,17,"Parroquia de San Sebastián, Bernal, Qro., A.R.",San Sebastián,,,,17062,18996,20.740708,-99.940938
+17_7,17,"Parroquia de la Divina Providencia, Ezequiel Montes, Qro., A.R.",La Divina Providencia,,,,26150,32396,20.666254,-99.898024
+17_8,17,"Parroquia de San Miguel Arcángel de Villaprogreso, Qro., A.R.",San Miguel Arcángel,,,,11540,13353,20.642125,-99.835486
+17_9,17,"Parroquia San Juan XXIII, Galeras",San Juan XXIII,,,,12826,15317,20.61615,-100.158629
+17_10,17,"Parroquia de San Nicolás Tolentino, Tequisquiapan.",San Nicolás Tolentino,,,,7058,8434,20.480175,-99.940038
+18_1,18,"Parroquia de Santiago Apóstol, Jalpan, Qro.",Santiago Apóstol,,,,22565,23349,21.217171,-99.473764
+18_2,18,"Parroquia de la Purísima Concepción, Landa de Matamoros, Qro., A.R.",Purísima Concepción,,,,6944,7000,21.184132,-99.321312
+18_3,18,"Parroquia de San José, Pinal de Amoles, Qro., A.R.",San José,,,,10747,9420,21.134681,-99.625454
+18_4,18,"Parroquia de Ntra. Sra. de la Luz Tancoyol, Qro., A.R.",Nuestra Señora de la Luz,,,,5832,5779,21.39918,-99.3297
+18_5,18,"Parroquia de Santa María de Guadalupe, Arroyoseco, Qro., A.R.",Santa María de Guadalupe,,,,6664,6416,21.548041,-99.688671
+18_6,18,"Parroquia de Santa María de Guadalupe, Ahuacatlán, Qro., A.R.",Santa María de Guadalupe,,,,12639,10675,21.2146,-99.54048
+18_7,18,"Parroquia del Inmaculado Corazón de María, Aguazarca, Qro., A.R.",Inmaculado Corazón de María,,,,7949,7467,21.21799,-99.09466
+18_8,18,"Parroquia de Santa Teresita, La Florida, Qro., A.R.",Santa Teresita,,,,2513,2514,21.41706,-99.73719
+18_9,18,"Parroquia de San Pedro, San Pedro Escanela, Qro., A.R.",San Pedro,,,,4939,4171,21.12383,-99.52696
+18_10,18,"Parroquia de San Francisco de Asís, Tilaco, Qro., A.R.",San Francisco de Asís,,,,2357,2139,21.16393,-99.19148
+18_11,18,"Parroquia de la Purísima Concepción de María, Purísima de Arista, Qro., A.R.",La Purísima Concepción de María,,,,5724,5492,21.310903,-99.510844
+19_1,19,"Parroquia de San José, Gto., A.R.",San José,,,,55410,57906,20.998493,-100.385065
+19_2,19,"Parroquia de los Siete Dolores de María, El Capulín, Gto., A.R.",Los Siete Dolores de María,,,,17105,17657,21.041314,-100.320978
+19_3,19,"Parroquia de El Divino Salvador, Dr. Mora, Gto., A.R.",El Divino Salvador,,,,25855,28174,21.142781,-100.317834
+19_4,19,"Parroquia de Nuestra Señora del Carmen, El Galomo, San José Iturbide, Gto., A.R.",Nuestra Señora del Carmen,,,,17557,18030,21.0582,-100.43614
+20_1,20,"Parroquia de San Juan Bautista, Victoria, Gto., A.R.",San Juan Bautista,,,,17961,20639,21.211982,-100.215984
+20_2,20,"Parroquia de El Espíritu Santo, Mineral del Espíritu Santo, Gto., A.R.",El Espíritu Santo,,,,1477,1278,21.54605,-100.16111
+20_3,20,"Parroquia de San Miguel, San Miguel Palmas, Qro., A.R.",San Miguel,,,,2917,2843,21.09928,-99.96318
+20_4,20,"Parroquia de Santo Tomás Apóstol, Tierra blanca, Gto., A.R.",Santo Tomás Apóstol,,,,21028,20406,21.099849,-100.157982
+20_5,20,"Parroquia de San Francisco de Asís, Xichú, Gto., A.R.",San Francisco de Asís,,,,8233,8694,21.298642,-100.059404
+20_6,20,"Parroquia de Santa Catarina, Sta. Catarina, Gto., A.R.",Santa Catarina,,,,5895,6207,21.139278,-100.066449
+20_7,20,"Parroquia de Jesús María, Atarjea, Gto., A.R.",Jesús María,,,,5597,5680,21.267081,-99.720002
+20_8,20,"Parroquia San Miguel, Casitas, Xichú, Gto.",San Miguel Casitas,,,,3668,3756,21.30755,-100.14024

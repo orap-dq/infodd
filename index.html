@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <!-- viewport: hace que la página se vea al tamaño real del celular -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Infodd · Información Diocesana Digital</title>
+  <meta name="theme-color" content="#1f8a99">
+  <!-- manifest.json: es lo que permite "instalar" la página como app -->
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="iconos/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="iconos/icono-192.png">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <!-- Encabezado fijo: botón de regresar, logo y título -->
+  <header class="barra">
+    <button id="btnAtras" class="btn-atras" aria-label="Regresar" hidden>‹</button>
+    <img src="iconos/logo.svg" alt="ORAP" class="logo">
+    <div class="titulo">
+      <strong>Infodd</strong>
+      <small>Información Diocesana Digital</small>
+    </div>
+  </header>
+
+  <!-- Aquí app.js dibuja cada pantalla (inicio, decanato, parroquia, ubicación) -->
+  <main id="vista" aria-live="polite">
+    <p class="cargando">Cargando información…</p>
+  </main>
+
+  <footer class="pie">ORAP · Vicaría Episcopal de Pastoral · Diócesis de Querétaro
+    <span id="estadoRed"></span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
