@@ -140,3 +140,9 @@ h2 { font-size: 1rem; color: var(--gris); margin: 18px 4px 8px;
 .mapa.alto { height: 360px; }
 .leaflet-tooltip.etiqueta { font-size: .78rem; padding: 2px 6px; }
 .nota-mapa { font-size: .75rem; color: var(--gris); margin: -6px 4px 12px; }
+
+/* Botón para buscar a la persona en Google Contactos */
+.btn-contacto { display: inline-block; margin-top: 6px; font-size: .85rem; font-weight: 600;
+  color: var(--verde); text-decoration: none; border: 1.5px solid var(--verde);
+  border-radius: 20px; padding: 4px 10px; }
+.btn-contacto:active { background: var(--verde-claro); }

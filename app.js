@@ -62,6 +62,25 @@ const miles = n => Number(n || 0).toLocaleString("es-MX");
 /** Muestra un valor o "Sin registro" en gris si está vacío. */
 const valor = v => v ? esc(v) : '<span class="vacio">Sin registro</span>';
 
+/** Muestra el nombre de una persona y, si existe, un botón para buscarla en
+ *  Google Contactos del usuario (allí se toca el número para marcar).
+ *  Se buscan el primer nombre y el primer apellido, sin títulos (Pbro., Lic.…),
+ *  porque así es más probable que coincida con como está guardado el contacto. */
+function persona(nombre) {
+  if (!nombre) return valor("");
+  const TITULOS = /^(pbro|lic|licda|mtro|mtra|dr|dra|ing|prof|profa|p|fr|sr|sra|srita|sor|hno|hna|mons|cngo)\.?$/i;
+  const partes = nombre.split(/\s+/).filter(t => !TITULOS.test(t));
+  // En nombres mexicanos los dos últimos son apellidos: el primer apellido
+  // es el penúltimo (si hay al menos 3 palabras).
+  // Primer nombre que no sea inicial ni abreviatura: en "J. Andrés Hurtado Reyna"
+  // se usa "Andrés"; en "Ma. Verónica Olvera Reséndiz", "Verónica".
+  const nombrePila = partes.slice(0, -2).find(t => !t.endsWith(".")) || partes[0];
+  const consulta = partes.length >= 3 ? `${nombrePila} ${partes[partes.length - 2]}` : partes.join(" ");
+  return `${esc(nombre)}
+    <a class="btn-contacto" target="_blank" rel="noopener"
+       href="https://contacts.google.com/search/${encodeURIComponent(consulta)}">👤 Buscar en mis contactos</a>`;
+}
+
 /** Convierte un teléfono en enlace tel: para que se marque al tocarlo. */
 function telefono(t) {
   if (!t) return valor("");
@@ -282,8 +301,8 @@ function pantallaDecanato(idd) {
     </section>
     <div id="mapa" class="mapa alto"></div>${NOTA_MAPA}
     <section class="ficha">
-      <div class="dato"><div class="etq">Decano</div><div class="val">${valor(d.Decano)}</div></div>
-      <div class="dato"><div class="etq">Moderador decanal</div><div class="val">${valor(d.ModeradorDecanal)}</div></div>
+      <div class="dato"><div class="etq">Decano</div><div class="val">${persona(d.Decano)}</div></div>
+      <div class="dato"><div class="etq">Moderador decanal</div><div class="val">${persona(d.ModeradorDecanal)}</div></div>
     </section>
     <section class="ficha">
       <div class="cifras">
@@ -310,8 +329,8 @@ function pantallaParroquia(idp, usuario) {
     </section>
     <div id="mapa" class="mapa"></div>${NOTA_MAPA}
     <section class="ficha">
-      <div class="dato"><div class="etq">Párroco</div><div class="val">${valor(p.Parroco)}</div></div>
-      <div class="dato"><div class="etq">Moderador del Consejo Parroquial</div><div class="val">${valor(p.ModeradorCPP)}</div></div>
+      <div class="dato"><div class="etq">Párroco</div><div class="val">${persona(p.Parroco)}</div></div>
+      <div class="dato"><div class="etq">Moderador del Consejo Parroquial</div><div class="val">${persona(p.ModeradorCPP)}</div></div>
       <div class="dato"><div class="etq">Teléfono de la oficina</div><div class="val">${telefono(p.TelOficina)}</div></div>
     </section>
     <section class="ficha">
