@@ -133,3 +133,10 @@ h2 { font-size: 1rem; color: var(--gris); margin: 18px 4px 8px;
 
 .pie { text-align: center; font-size: .72rem; color: var(--gris); padding: 16px 14px 24px; }
 #estadoRed { display: block; margin-top: 4px; }
+
+/* ---------- Mapa ---------- */
+.mapa { height: 300px; border-radius: var(--radio); border: 1px solid var(--borde);
+        margin-bottom: 12px; background: #e9eef0; z-index: 0; }
+.mapa.alto { height: 360px; }
+.leaflet-tooltip.etiqueta { font-size: .78rem; padding: 2px 6px; }
+.nota-mapa { font-size: .75rem; color: var(--gris); margin: -6px 4px 12px; }

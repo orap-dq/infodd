@@ -9,10 +9,10 @@
      - Datos (carpeta datos/): primero internet, y si no hay, la copia
        guardada. Así siempre se ve lo más nuevo que capturó el Infodd Editor.
    ========================================================================== */
-const VERSION = "infodd-v2";
+const VERSION = "infodd-v3";
 
 const ARCHIVOS_APP = [
-  "./", "index.html", "estilos.css", "app.js", "manifest.json",
+  "./", "index.html", "estilos.css", "app.js", "manifest.json", "lib/leaflet.js", "lib/leaflet.css",
   "iconos/logo.svg", "iconos/icono-192.png", "iconos/icono-512.png",
   "datos/decanatos.csv", "datos/parroquias.csv", "datos/misas.csv", "datos/poligonos.geojson",
 ];
