@@ -1,7 +1,7 @@
 IdP,IdD,Parroquia,NombreCorto,Parroco,ModeradorCPP,TelOficina,Hab2020,Hab2026,Latitud,Longitud
 1_1,1,"Parroquia de Santiago Querétaro, Qro., A.R.",Santiago,,,,6492,6653,20.594829,-100.389393
 1_2,1,"Parroquia del Sagrado Corazón de Jesús, Querétaro",Sagrado Corazón de Jesús,,Ma. del Rayo Rodríguez García,,3881,3147,20.591914,-100.393924
-1_3,1,"Parroquia de la Divina Pastora San Francisquito, Querétaro, Qro.",Divina Pastora,,María Alejandra Morales Juárez,,6897,7200,20.589331,-100.381372
+1_3,1,"Parroquia de la Divina Pastora San Francisquito, Querétaro, Qro.",Divina Pastora,Pbro. Rogelio Olvera Vargas,María Alejandra Morales Juárez,,6897,7200,20.589331,-100.381372
 1_4,1,"Parroquia de Santa Ana, Querétaro, Qro., A.R.",Santa Ana,,Mónica Dolores Granados Pérez,,6823,7038,20.594312,-100.401537
 1_5,1,"Parroquia de Cristo Rey, Querétaro, Qro., A.R.",Cristo Rey,,José Israel Martínez Carrillo,,3637,3039,20.587383,-100.406327
 1_6,1,"Parroquia de N. Sra. del Rosario del Rayo, Querétaro, Qro., A.R.",Nuestra Señora del Rosario del Rayo,,,,8113,7420,20.581977,-100.390362
@@ -39,8 +39,8 @@ IdP,IdD,Parroquia,NombreCorto,Parroco,ModeradorCPP,TelOficina,Hab2020,Hab2026,La
 6_6,6,"Parroquia del Espíritu Santo, Emiliano Zapata, Qro., A.R.",Espíritu Santo,,Susana Martínez Martínez,,28747,36969,20.554037,-100.43771
 7_1,7,"Parroquia de la Sagrada Familia, Querétaro, Qro., A.R.",La Sagrada Familia,,,,19360,20318,20.571532,-100.412519
 7_2,7,"Parroquia de los Beatos Mártires Mexicanos de Cristo Rey, Querétaro, Qro.",Los Beatos Mártires Mexicanos de Cristo Rey,,,,20888,23575,20.581412,-100.421682
-7_3,7,"Parroquia de la Virgen de la Anunciación, A.R.",La Virgen de la Anunciación,,Mario Luis Pedroza y Ramírez,,18165,20200,20.54281,-100.414703
-7_4,7,"Parroquia de Nuestra Señora de la Esperanza, Querétaro, A. R",Nuestra Señora de la Esperanza,,Silvia Mercedes del Valle Márquez,,25098,27068,20.546348,-100.407278
+7_3,7,"Parroquia de la Virgen de la Anunciación, A.R.",La Virgen de la Anunciación,Pbro. Dr. Javier Coellar Ríos,Mario Luis Pedroza y Ramírez,,18165,20200,20.54281,-100.414703
+7_4,7,"Parroquia de Nuestra Señora de la Esperanza, Querétaro, A. R",Nuestra Señora de la Esperanza,Pbro. Jorge Ramírez Casas,Silvia Mercedes del Valle Márquez,,25098,27068,20.546348,-100.407278
 7_5,7,"Parroquia de Nuestra Señora de Fátima, San José de los Olvera, Corregidora, Qro.",Nuestra Señora de Fátima,,,,12971,13556,20.556488,-100.414214
 7_6,7,"Parroquia de San Juan Pablo II, Corregidora, Qro., A.R.",San Juan Pablo II,,,,14782,20336,20.51948,-100.4128
 8_1,8,"Parroquia de Santa Rosa de Lima, Sta. Rosa Jáuregui, Qro., A.R.",Santa Rosa de Lima,,Juana Cecilia Martínez Granados,,32161,34587,20.741864,-100.44857
